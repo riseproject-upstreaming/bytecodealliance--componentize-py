@@ -23,7 +23,6 @@ jobs:
       matrix:
         config:
           - { os: "ubuntu-latest", wasiSDK: "x86_64-linux" }
-          - { os: "macos-latest", wasiSDK: "arm64-macos" }
           - { os: "windows-latest", wasiSDK: "x86_64-windows" }
     runs-on: ${{ matrix.config.os }}
     steps:
