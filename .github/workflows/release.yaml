@@ -16,8 +16,7 @@ env:
   CARGO_TERM_COLOR: always
 
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
 
 jobs:
   release:
@@ -246,7 +245,7 @@ jobs:
   update_canary_release:
     name: Update canary release
     needs: [checksums, sdist]
-    if: github.ref == 'refs/heads/main'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
