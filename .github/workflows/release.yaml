@@ -58,26 +58,6 @@ jobs:
               targetDir: "target/riscv64gc-unknown-linux-gnu/release",
             }
           - {
-              os: "macos-latest",
-              arch: "amd64",
-              maturin_target: "x86_64",
-              wasiSDK: "arm64-macos",
-              extension: "",
-              buildArgs: "",
-              target: "",
-              targetDir: "target/release",
-            }
-          - {
-              os: "macos-latest",
-              arch: "aarch64",
-              maturin_target: "aarch64",
-              wasiSDK: "arm64-macos",
-              extension: "",
-              buildArgs: "--target aarch64-apple-darwin",
-              target: "aarch64-apple-darwin",
-              targetDir: "target/aarch64-apple-darwin/release",
-            }
-          - {
               os: "windows-latest",
               arch: "amd64",
               maturin_target: "x64",
